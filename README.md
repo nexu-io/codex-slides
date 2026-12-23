@@ -4,6 +4,9 @@
 
 <h1 align="center">Codex Slides</h1>
 
+> [!TIP]
+> **☁️ Want to create visual AI decks in your browser without local Codex setup?** Try **[OpenDesign Cloud](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=codex_slides_top_en)** — generate decks, prototypes, and videos online in one workspace.
+
 <p align="center">
   <strong>The open-source AI slide studio that lives inside Codex.</strong><br />
   Turn a prompt, a repo, or a pile of files into a beautiful, presentation-ready deck — without leaving your coding agent.
